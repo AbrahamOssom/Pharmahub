@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Cart - PharmaHub</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+  <!-- Same Navbar as in shop.html -->
+  <header id="header">
+    <div class="container">
+      <div class="logo-container">
+        <div class="logo-circle">
+          <h3 class="logo-icon">+</h3>
+        </div>
+        <h3 class="logo-text">PharmaHub</h3>
+      </div>
+      <nav id="navbar">
+        <ul>
+          <li><a href="../home/index.html">Home</a></li>
+          <li><a href="../shop 1/shop.html">Shop <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="painkiller.html">Pain Killers</a></li>
+              <li><a href="Cough.html">Cough & Flu</a></li>
+              <li><a href="antibiotics.html">Antibiotics</a></li>
+              <li><a href="herbal.html">Herbal</a></li>
+            </ul>
+          </li>
+          <li><a href="../pro web/index.html">MyHealth</a></li>
+          <li><a href="../about page/imdex.html">About</a></li>
+          <li><a href="../contact/contact.html">Connect</a></li>
+          <li class="login-btn" id="nav-auth-btn"><a href="../login_registers/index.php">Login</a></li>
+          <li class="cart-icon"><a href="../cart/cart.html"><i class="fa-solid fa-bag-shopping"></i> <span class="cart-count">2</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Cart Section -->
+  <section class="cart-page section-p1">
+    <div class="container">
+      <h2>Your Shopping Cart</h2>
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+            <th>Remove</th>
+          </tr>
+        </thead>
+        <tbody id="cart-items">
+          <!-- Items rendered dynamically by cart.js -->
+        </tbody>
+      </table>
+
+      <div class="cart-summary">
+        <h3>Cart Summary</h3>
+        <p>Subtotal: <span id="cart-subtotal">Ghc0.00</span></p>
+        <p>Shipping: <span>Ghc20.00</span></p>
+        <hr>
+        <p><strong>Total: <span id="cart-total">Ghc0.00</span></strong></p>
+        <button class="btn primary-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer and Back to Top -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="logo-container">
+          <div class="logo-circle">
+            <span class="logo-icon">+</span>
+          </div>
+          <span class="logo-text">PharmaHub</span>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+  <script src="cart.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const authBtn = document.getElementById('nav-auth-btn');
+        if (authBtn) {
+            fetch('../login_registers/session_check.php')
+                .then(r => r.json())
+                .then(d => {
+                    authBtn.innerHTML = d.logged_in
+                        ? `<a href="../login_registers/login_register.php?logout=1">Logout (${d.name})</a>`
+                        : `<a href="../login_registers/index.php">Login</a>`;
+                }).catch(() => {});
+        }
+    });
+  </script>
+</body>
+</html>

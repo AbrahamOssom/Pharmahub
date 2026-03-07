@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaHub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header id="header">
+        <div class="container">
+            <div class="logo-container">
+                <div class="logo-circle">
+                    <h3 class="logo-icon">+</h3>
+                </div>
+                <h3 class="logo-text">PharmaHub</h3>
+            </div>
+            
+            <nav id="navbar">
+                <ul>
+                    <li><a href="../home/index.html">Home</a></li>
+                    <li class="active">
+                        <a href="../shop 1/shop.html">Shop <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="painkiller.html">Pain Killers</a></li>
+                            <li><a href="Cough.html">Cough & Flu</a></li>
+                            <li><a href="antibiotics.html">Antibiotics</a></li>
+                            <li><a href="herbal.html">Herbal</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../pro web/index.html">MyHealth</a></li>
+                    <li><a href="../about page/imdex.html">About</a></li>
+                    <li><a href="../contact/contact.html">Connect</a></li>
+                    <li class="login-btn" id="nav-auth-btn"><a href="../login_registers/index.php">Login</a></li>
+                    <li class="cart-icon"><a href="../cart/cart.html"><i class="fa-solid fa-bag-shopping"></i> <span class="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+            
+        </div>
+    </header>
+
+    <!-- Product Showcase -->
+    <section id="products" class="section-p1">
+        <div class="section-header">
+            <h2>Available Products</h2>
+            <p>Trusted Medication And Remedies</p>
+        </div>
+        
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/actilife.jpg" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=actilife">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Supplements</span>
+                    <h2 class="name">ActiLife Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="actilife" data-name="ActiLife Premium" data-price="200.00" data-image="img/actilife.jpg">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/amoxicillin.jpg" alt="Amoxicillin">
+                    <a class="quick-view" href="quick-view.html?id=amoxicillin">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Antibiotics</span>
+                    <h3 class="name">Amoxicillin Pro</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span class="review-count">(87)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc150.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="amoxicillin" data-name="Amoxicillin Pro" data-price="150.00" data-image="img/amoxicillin.jpg">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/aspirin.jpg" alt="Aspirin">
+                    <a class="quick-view" href="quick-view.html?id=aspirin">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Pain Relief</span>
+                    <h3 class="name">Aspirin Plus</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span class="review-count">(203)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="aspirin" data-name="Aspirin Plus" data-price="200.00" data-image="img/aspirin.jpg">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/vitam-c.webp" alt="Vitamin C">
+                    <a class="quick-view" href="quick-view.html?id=vitam-c">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">cold and flu</span>
+                    <h3 class="name">Premium Vitamin C</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(176)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc20.00</span>
+                        <span class="original">Ghc30.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="vitam-c" data-name="Premium Vitamin C" data-price="20.00" data-image="img/vitam-c.webp">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/paracetamol.webp" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=paracetamol">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Pain Relief</span>
+                    <h2 class="name">paracetamol Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="paracetamol" data-name="Premium Paracetamol" data-price="200.00" data-image="img/paracetamol.webp">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/ibuprofen.png" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=ibuprofen">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Pain Relief</span>
+                    <h2 class="name">Ibuprofen Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="ibuprofen" data-name="Premium Ibuprofen" data-price="200.00" data-image="img/ibuprofen.png">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 7 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/diclofenac.png" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=diclofenac">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Pain Relief</span>
+                    <h2 class="name">Diclofenac Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="diclofenac" data-name="Premium Diclofenac" data-price="200.00" data-image="img/diclofenac.png">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 8 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/diphenhydramine.png" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=diphenhydramine">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Cold and Flu</span>
+                    <h2 class="name">Diphenhydramine Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="diphenhydramine" data-name="Premium Diphenhydramine" data-price="200.00" data-image="img/diphenhydramine.png">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 9 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/lora.webp" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=lora">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Cold and Flu</span>
+                    <h2 class="name">Loratadine Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="lora" data-name="Premium Loratadine" data-price="200.00" data-image="img/lora.webp">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 10 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/pseudo.png" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=pseudo">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Cold and Flu</span>
+                    <h2 class="name">Pseudoephedrine Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="pseudo" data-name="Premium Pseudoephedrine" data-price="200.00" data-image="img/pseudo.png">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 11 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/azithromycin.jpg" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=azithromycin">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Antibiotics</span>
+                    <h2 class="name">Azithromycin Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="azithromycin" data-name="Premium Azithromycin" data-price="200.00" data-image="img/azithromycin.jpg">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 12 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/metronidazole.jpg" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=metronidazole">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Antibiotics</span>
+                    <h2 class="name">Metronidazole Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="metronidazole" data-name="Premium Metronidazole" data-price="200.00" data-image="img/metronidazole.jpg">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 13 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/ciproflox.png" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=ciproflox">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Antibiotics</span>
+                    <h2 class="name">Ciprofloxacin Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="ciproflox" data-name="Premium Ciprofloxacin" data-price="200.00" data-image="img/ciproflox.png">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 15 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/angelherbal.jpg" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=angelherbal">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Herbal</span>
+                    <h2 class="name">Herbal Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="angelherbal" data-name="Angel Herbal Mixture" data-price="200.00" data-image="img/angelherbal.jpg">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product 16 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/masada.png" alt="ActiLife Nutritional Supplements">
+                    <a class="quick-view" href="quick-view.html?id=masada">Quick View</a>
+                </div>
+                <div class="product-info">
+                    <span class="category">Herbal</span>
+                    <h2 class="name">Herbal Premium</h2>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="review-count">(142)</span>
+                    </div>
+                    <div class="price">
+                        <span class="current">Ghc200.00</span>
+                        <span class="original">Ghc250.00</span>
+                    </div>
+                    <button class="add-to-cart" data-id="masada" data-name="Masada Herbal Mixture" data-price="200.00" data-image="img/masada.png">Add to Cart</button>
+                </div>
+            </div>
+           
+        </div>
+        
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Informed</h2>
+                <p>Subscribe to receive health tips, exclusive offers, and product updates</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn primary-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                    <div class="logo-container">
+                        <div class="logo-circle">
+                            <span class="logo-icon">+</span>
+                        </div>
+                        <span class="logo-text">PharmaHub</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>    
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <script src="cart-utils.js"></script>
+    <script src="shop-init.js"></script>
+</body>
+</html>

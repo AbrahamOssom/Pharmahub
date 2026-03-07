@@ -1,0 +1,443 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+:root {
+    --primary-color: #008080;
+    --primary-dark: #006666;
+    --primary-light: #00b3b3;
+    --secondary-color: #90e0d3;
+    --accent-color: #49E6C0;
+    --white-color: #fff;
+    --black-color: #222;
+    --dark-color: #1a1a1a;
+    --gray-color: #f5f5f5;
+    --light-gray: #e0e0e0;
+    --text-color: #333;
+    --text-light: #777;
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+    --border-radius: 12px;
+    --box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+    background-color: var(--white-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-p1 {
+    padding: 80px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-align: center;
+    transition: var(--transition);
+    cursor: pointer;
+    border: none;
+}
+
+.shopnow {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.shopnown:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.learnmore {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.learnmore:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    transform: translateY(-3px);
+}
+
+.outline-btn {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.outline-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+#header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 15px 10px;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-circle {
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.logo-icon {
+    color: var(--white-color);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: 1px;
+    font-family: 'Playfair Display', serif;
+}
+
+#navbar ul {
+    display: flex;
+    align-items: end;
+}
+
+#navbar li {
+    position: relative;
+    padding: 0 20px;
+}
+
+#navbar li a {
+    font-weight: 500;
+    color: var(--text-color);
+    transition: var(--transition);
+    position: relative;
+}
+
+#navbar li a:after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    bottom: -5px;
+    left: 0;
+    transition: var(--transition);
+}
+
+#navbar li a:hover:after,
+#navbar li a.active:after {
+    width: 100%;
+}
+
+#navbar li a.active,
+#navbar li a:hover {
+    color: var(--primary-color);
+}
+
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--white-color);
+    width: 200px;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+    z-index: 999;
+    border-radius: var(--border-radius);
+    padding: 10px 0;
+    display: block;
+    flex-direction: column;
+}
+
+#navbar li:hover .dropdown {
+    opacity: 1;
+    visibility: visible;
+}
+
+.dropdown li {
+    width: 100%;
+    padding: 8px 20px;
+}
+
+.dropdown li a {
+    display: block;
+    color: var(--text-color);
+}
+
+.dropdown li a:hover {
+    color: var(--primary-color);
+    padding-left: 5px;
+}
+
+.cart-icon a {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.cart-count {
+    background: var(--primary-color);
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.contact {
+    position: relative;
+    min-height: 100vh;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #008080;
+}
+
+.contact .content {
+    max-width: 700px;
+    text-align: center;
+    padding: 50px;
+}
+
+.contact .content h2 {
+    font-size: 5rem;
+    color: white;
+    font-weight: 200;
+    font-family: 'EB Garamond', serif;
+}
+
+.contact .content p {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+.ccontainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: space-between;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.ccontainer .contactinfo {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.ccontainer .contactinfo .box {
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+    cursor: pointer;
+}
+
+.ccontainer .contactinfo .box .icon {
+    min-width: 60px;
+    height: 60px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    transition: 0.5s;
+}
+
+.ccontainer .contactinfo .box:hover .icon {
+    background: aqua;
+    color: whitesmoke;
+}
+
+.ccontainer .contactinfo .box .text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    font-size: 1rem;
+    color:white;
+    font-weight: 300;
+}
+
+.ccontainer .contactinfo .box .text h3 {
+    font-weight: 500;
+    color:white;
+    font-size: 25px;
+}
+
+.ccontainer .contactinfo .txt {
+    color: #fff;
+    margin-top: 50px;
+    font-weight: 500;
+    padding-left: 10px;
+    border-left: 8px solid brown;
+    line-height: 1.5;
+}
+
+.sci {
+    display: flex;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.sci li a {
+    color: #fff;
+    font-size: 1.5rem;
+    transition: 0.5s;
+}
+
+.sci li a:hover {
+    color: aqua;
+}
+
+.ccontainer .contactform {
+    flex: 1 1 400px;
+    max-width: 600px;
+    background: #fff;
+    padding: 40px;
+    box-shadow: var(--box-shadow);
+    border-radius: var(--border-radius);
+}
+
+.ccontainer .contactform h2 {
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.ccontainer .contactform .inputBox {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.ccontainer .contactform .inputBox input,
+.ccontainer .contactform .inputBox textarea {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 1rem;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid #333;
+    outline: none;
+    resize: vertical;
+    height: auto;
+}
+
+.ccontainer .contactform .inputBox textarea {
+    height: 150px;
+}
+
+.ccontainer .contactform .inputBox span {
+    position: absolute;
+    left: 0;
+    pointer-events: none;
+    padding: 5px 0;
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #666;
+    transition: 0.5s;
+}
+
+.ccontainer .contactform .inputBox input:focus ~ span,
+.ccontainer .contactform .inputBox textarea:focus ~ span,
+.ccontainer .contactform .inputBox input:valid ~ span,
+.ccontainer .contactform .inputBox textarea:valid ~ span {
+    color: brown;
+    font-size: 0.85rem;
+    transform: translateY(-20px);
+}
+
+.ccontainer .contactform .inputBox input[type="submit"] {
+    width: 100px;
+    background: aqua;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+@media (max-width: 991px) {
+    .contact {
+        padding: 50px;
+    }
+    .ccontainer {
+        flex-direction: column;
+        align-items: center;
+    }
+    .ccontainer .contactinfo,
+    .ccontainer .contactform {
+        width: 100%;
+        max-width: 100%;
+    }
+    .ccontainer .contactform {
+        padding: 50px 20px;
+    }
+}
